@@ -1,0 +1,120 @@
+{
+  "name": "Creamy Classic Hummus",
+  "source": "https://mediterraneankitchen.com/hummus",
+  "credit": "Chef Amira Hassan",
+  "description": "Smooth, creamy hummus made from scratch with chickpeas, tahini, and lemon. Perfect for dipping vegetables or spreading on pita bread.",
+  "keywords": ["healthy", "vegan", "vegetarian", "gluten-free", "dairy-free", "mediterranean", "snack", "dip"],
+  "categories": ["snacks", "mediterranean", "appetizer"],
+  "prep_time": "PT10M",
+  "servings": 6,
+  "ingredients": [
+    {
+      "name": "canned chickpeas",
+      "quantity": 1,
+      "unit": "can",
+      "notes": "15 oz, drained and rinsed"
+    },
+    {
+      "name": "tahini",
+      "quantity": 0.25,
+      "unit": "cup",
+      "notes": "well-stirred"
+    },
+    {
+      "name": "lemon juice",
+      "quantity": 0.25,
+      "unit": "cup",
+      "notes": "freshly squeezed"
+    },
+    {
+      "name": "garlic clove",
+      "quantity": 1,
+      "unit": "small",
+      "notes": "minced"
+    },
+    {
+      "name": "extra virgin olive oil",
+      "quantity": 2,
+      "unit": "tablespoons",
+      "notes": "plus extra for serving"
+    },
+    {
+      "name": "ground cumin",
+      "quantity": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "name": "salt",
+      "quantity": 0.5,
+      "unit": "teaspoon",
+      "notes": "or to taste"
+    },
+    {
+      "name": "ice water",
+      "quantity": 2,
+      "unit": "tablespoons",
+      "notes": "as needed for consistency"
+    },
+    {
+      "name": "paprika",
+      "quantity": 0.25,
+      "unit": "teaspoon",
+      "notes": "for garnish"
+    },
+    {
+      "name": "fresh parsley",
+      "quantity": 1,
+      "unit": "tablespoon",
+      "notes": "chopped, for garnish"
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "For extra smooth hummus, remove the skins from the chickpeas by rubbing them with a kitchen towel.",
+      "duration": "PT3M",
+      "notes": "This step is optional but makes a big difference in texture"
+    },
+    {
+      "order": 2,
+      "instruction": "In a food processor, combine tahini and lemon juice. Process for 1 minute until creamy and whipped.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 3,
+      "instruction": "Add olive oil, minced garlic, cumin, and salt. Process for 30 seconds, scrape sides, and process 30 seconds more.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 4,
+      "instruction": "Add half the chickpeas and process for 1 minute. Scrape sides and add remaining chickpeas.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 5,
+      "instruction": "Process for 1-2 minutes until thick and quite smooth. With processor running, slowly add ice water until desired consistency is reached.",
+      "duration": "PT2M",
+      "notes": "The hummus should be creamy but not too thin"
+    },
+    {
+      "order": 6,
+      "instruction": "Taste and adjust seasoning with more salt, lemon juice, or garlic as needed.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 7,
+      "instruction": "Transfer to a serving bowl and use the back of a spoon to create a shallow well in the center.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 8,
+      "instruction": "Drizzle with olive oil and sprinkle with paprika and fresh parsley.",
+      "duration": "PT1M"
+    }
+  ],
+  "notes": "Hummus can be stored in the refrigerator for up to 1 week. Serve with fresh vegetables, pita bread, or crackers. For variations, try adding roasted red peppers or sun-dried tomatoes.",
+  "media_urls": [
+    "https://images.unsplash.com/photo-1571197119282-7c4d9e36f3d6",
+    "https://images.unsplash.com/photo-1605449278177-b0b8b5b8b5b5"
+  ]
+}

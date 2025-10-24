@@ -1,0 +1,92 @@
+{
+  "name": "Fluffy Buttermilk Pancakes",
+  "source": "https://example.com/pancakes",
+  "credit": "Chef Sarah Johnson",
+  "description": "Light, fluffy pancakes perfect for weekend mornings. These classic buttermilk pancakes are easy to make and always a crowd pleaser.",
+  "keywords": ["quick", "breakfast", "comfort-food", "family-friendly"],
+  "categories": ["breakfast", "american"],
+  "prep_time": "PT10M",
+  "cook_time": "PT15M",
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "all-purpose flour",
+      "quantity": 2,
+      "unit": "cups"
+    },
+    {
+      "name": "sugar",
+      "quantity": 2,
+      "unit": "tablespoons"
+    },
+    {
+      "name": "baking powder",
+      "quantity": 2,
+      "unit": "teaspoons"
+    },
+    {
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "name": "buttermilk",
+      "quantity": 1.75,
+      "unit": "cups"
+    },
+    {
+      "name": "large eggs",
+      "quantity": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "melted butter",
+      "quantity": 4,
+      "unit": "tablespoons",
+      "notes": "plus extra for cooking"
+    },
+    {
+      "name": "vanilla extract",
+      "quantity": 1,
+      "unit": "teaspoon"
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "In a large bowl, whisk together flour, sugar, baking powder, and salt.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 2,
+      "instruction": "In another bowl, whisk together buttermilk, eggs, melted butter, and vanilla extract.",
+      "duration": "PT3M"
+    },
+    {
+      "order": 3,
+      "instruction": "Pour the wet ingredients into the dry ingredients and stir until just combined. Don't overmix - a few lumps are okay.",
+      "duration": "PT2M",
+      "notes": "Overmixing will make pancakes tough"
+    },
+    {
+      "order": 4,
+      "instruction": "Heat a griddle or large skillet over medium heat. Lightly butter the surface.",
+      "duration": "PT3M"
+    },
+    {
+      "order": 5,
+      "instruction": "Pour 1/4 cup of batter for each pancake onto the griddle. Cook until bubbles form on surface and edges look set, about 2-3 minutes.",
+      "duration": "PT3M"
+    },
+    {
+      "order": 6,
+      "instruction": "Flip pancakes and cook until golden brown on the other side, about 1-2 minutes more.",
+      "duration": "PT2M"
+    }
+  ],
+  "notes": "Serve immediately with butter and maple syrup. For extra fluffy pancakes, separate the eggs and whip the whites before folding into the batter.",
+  "media_urls": [
+    "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445",
+    "https://images.unsplash.com/photo-1506084868230-bb9d95c24759"
+  ]
+}

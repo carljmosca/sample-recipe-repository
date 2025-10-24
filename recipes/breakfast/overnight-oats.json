@@ -1,0 +1,89 @@
+{
+  "name": "Vanilla Berry Overnight Oats",
+  "source": "https://healthyeats.com/overnight-oats",
+  "credit": "Nutritionist Emma Davis",
+  "description": "A healthy, make-ahead breakfast that's ready when you wake up. Creamy oats with fresh berries and a hint of vanilla.",
+  "keywords": ["healthy", "make-ahead", "vegetarian", "gluten-free", "quick", "no-cook"],
+  "categories": ["breakfast", "healthy"],
+  "prep_time": "PT5M",
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "rolled oats",
+      "quantity": 0.5,
+      "unit": "cup",
+      "notes": "use gluten-free oats if needed"
+    },
+    {
+      "name": "milk of choice",
+      "quantity": 0.5,
+      "unit": "cup",
+      "notes": "almond, oat, or dairy milk"
+    },
+    {
+      "name": "Greek yogurt",
+      "quantity": 2,
+      "unit": "tablespoons"
+    },
+    {
+      "name": "chia seeds",
+      "quantity": 1,
+      "unit": "tablespoon"
+    },
+    {
+      "name": "maple syrup",
+      "quantity": 1,
+      "unit": "tablespoon"
+    },
+    {
+      "name": "vanilla extract",
+      "quantity": 0.5,
+      "unit": "teaspoon"
+    },
+    {
+      "name": "mixed berries",
+      "quantity": 0.25,
+      "unit": "cup",
+      "notes": "fresh or frozen"
+    },
+    {
+      "name": "chopped nuts",
+      "quantity": 1,
+      "unit": "tablespoon",
+      "notes": "almonds or walnuts, optional"
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "In a mason jar or container, combine oats, milk, yogurt, chia seeds, maple syrup, and vanilla extract.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 2,
+      "instruction": "Stir well to combine all ingredients thoroughly.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 3,
+      "instruction": "Add half of the berries and gently fold in.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 4,
+      "instruction": "Cover and refrigerate for at least 4 hours or overnight.",
+      "duration": "PT4H",
+      "notes": "Can be made up to 3 days ahead"
+    },
+    {
+      "order": 5,
+      "instruction": "Before serving, top with remaining berries and chopped nuts if using.",
+      "duration": "PT1M"
+    }
+  ],
+  "notes": "Customize with your favorite fruits, nuts, or seeds. For a vegan version, use plant-based milk and yogurt.",
+  "media_urls": [
+    "https://images.unsplash.com/photo-1571091718767-18b5b1457add",
+    "https://images.unsplash.com/photo-1574484284002-952d92456975"
+  ]
+}

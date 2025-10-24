@@ -1,0 +1,97 @@
+{
+  "name": "Authentic Spaghetti Carbonara",
+  "source": "https://italianrecipes.com/carbonara",
+  "credit": "Nonna Maria Rossi",
+  "description": "A classic Roman pasta dish with eggs, cheese, pancetta, and black pepper. No cream needed - just perfect technique.",
+  "keywords": ["italian", "pasta", "classic", "dinner", "quick"],
+  "categories": ["dinner", "italian", "pasta"],
+  "prep_time": "PT10M",
+  "cook_time": "PT15M",
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "spaghetti",
+      "quantity": 400,
+      "unit": "grams",
+      "notes": "or 14 oz"
+    },
+    {
+      "name": "pancetta",
+      "quantity": 150,
+      "unit": "grams",
+      "notes": "diced, or guanciale if available"
+    },
+    {
+      "name": "large eggs",
+      "quantity": 3,
+      "unit": "whole"
+    },
+    {
+      "name": "large egg yolk",
+      "quantity": 1,
+      "unit": "whole"
+    },
+    {
+      "name": "Pecorino Romano cheese",
+      "quantity": 100,
+      "unit": "grams",
+      "notes": "freshly grated"
+    },
+    {
+      "name": "black pepper",
+      "quantity": 1,
+      "unit": "teaspoon",
+      "notes": "freshly ground, coarse"
+    },
+    {
+      "name": "salt",
+      "quantity": 1,
+      "unit": "tablespoon",
+      "notes": "for pasta water"
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Bring a large pot of salted water to boil. Cook spaghetti according to package directions until al dente.",
+      "duration": "PT10M",
+      "notes": "Reserve 1 cup pasta water before draining"
+    },
+    {
+      "order": 2,
+      "instruction": "While pasta cooks, heat a large skillet over medium heat. Add pancetta and cook until crispy.",
+      "duration": "PT5M"
+    },
+    {
+      "order": 3,
+      "instruction": "In a bowl, whisk together eggs, egg yolk, grated cheese, and black pepper until smooth.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 4,
+      "instruction": "When pasta is ready, drain and immediately add to the skillet with pancetta. Remove from heat.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 5,
+      "instruction": "Quickly pour the egg mixture over the hot pasta, tossing constantly to create a creamy sauce.",
+      "duration": "PT2M",
+      "notes": "Work quickly to prevent eggs from scrambling"
+    },
+    {
+      "order": 6,
+      "instruction": "Add pasta water gradually while tossing until you achieve a silky, creamy consistency.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 7,
+      "instruction": "Serve immediately with extra cheese and black pepper on the side.",
+      "duration": "PT1M"
+    }
+  ],
+  "notes": "The key is working quickly and using the heat from the pasta to cook the eggs gently. Never add cream to authentic carbonara!",
+  "media_urls": [
+    "https://images.unsplash.com/photo-1621996346565-e3dbc353d2e5",
+    "https://images.unsplash.com/photo-1563379091339-03246963d51a"
+  ]
+}

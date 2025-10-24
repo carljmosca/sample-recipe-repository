@@ -1,0 +1,77 @@
+{
+  "name": "Perfect Grilled Cheese Sandwich",
+  "description": "The ultimate comfort food - crispy, buttery bread with melted cheese inside. Simple ingredients, perfect technique.",
+  "keywords": ["comfort-food", "quick", "vegetarian", "lunch", "sandwich"],
+  "categories": ["lunch", "american", "comfort-food"],
+  "prep_time": "PT5M",
+  "cook_time": "PT8M",
+  "servings": 1,
+  "ingredients": [
+    {
+      "name": "bread slices",
+      "quantity": 2,
+      "unit": "slices",
+      "notes": "thick-cut white or sourdough"
+    },
+    {
+      "name": "butter",
+      "quantity": 2,
+      "unit": "tablespoons",
+      "notes": "room temperature"
+    },
+    {
+      "name": "cheddar cheese",
+      "quantity": 2,
+      "unit": "slices",
+      "notes": "or cheese of choice"
+    },
+    {
+      "name": "mayonnaise",
+      "quantity": 1,
+      "unit": "tablespoon",
+      "notes": "optional, for extra crispiness"
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Heat a skillet or griddle over medium-low heat.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 2,
+      "instruction": "Butter one side of each bread slice. If using mayo, spread it on the other side.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 3,
+      "instruction": "Place one slice butter-side down in the skillet. Add cheese slices on top.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 4,
+      "instruction": "Top with second bread slice, butter-side up.",
+      "duration": "PT30S"
+    },
+    {
+      "order": 5,
+      "instruction": "Cook for 3-4 minutes until bottom is golden brown and crispy.",
+      "duration": "PT4M",
+      "notes": "Don't rush - low heat ensures cheese melts before bread burns"
+    },
+    {
+      "order": 6,
+      "instruction": "Flip carefully and cook another 2-3 minutes until second side is golden and cheese is fully melted.",
+      "duration": "PT3M"
+    },
+    {
+      "order": 7,
+      "instruction": "Remove from heat and let cool for 1 minute before cutting diagonally.",
+      "duration": "PT1M"
+    }
+  ],
+  "notes": "The key is low heat and patience. For extra flavor, try mixing different cheeses or adding thin slices of tomato or ham.",
+  "media_urls": [
+    "https://images.unsplash.com/photo-1528735602780-2552fd46c7af"
+  ]
+}

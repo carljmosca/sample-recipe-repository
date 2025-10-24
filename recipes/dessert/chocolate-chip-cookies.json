@@ -1,0 +1,125 @@
+{
+  "name": "Classic Chocolate Chip Cookies",
+  "source": "https://bakingbasics.com/chocolate-chip-cookies",
+  "credit": "Grandma Betty's Recipe",
+  "description": "Soft, chewy chocolate chip cookies with crispy edges. The perfect balance of sweet and salty with plenty of chocolate chips.",
+  "keywords": ["dessert", "cookies", "chocolate", "baking", "family-friendly", "vegetarian"],
+  "categories": ["dessert", "cookies", "american"],
+  "prep_time": "PT15M",
+  "cook_time": "PT12M",
+  "servings": 24,
+  "ingredients": [
+    {
+      "name": "all-purpose flour",
+      "quantity": 2.25,
+      "unit": "cups"
+    },
+    {
+      "name": "baking soda",
+      "quantity": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "name": "salt",
+      "quantity": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "name": "unsalted butter",
+      "quantity": 1,
+      "unit": "cup",
+      "notes": "room temperature"
+    },
+    {
+      "name": "granulated sugar",
+      "quantity": 0.75,
+      "unit": "cup"
+    },
+    {
+      "name": "brown sugar",
+      "quantity": 0.75,
+      "unit": "cup",
+      "notes": "packed"
+    },
+    {
+      "name": "large eggs",
+      "quantity": 2,
+      "unit": "whole"
+    },
+    {
+      "name": "vanilla extract",
+      "quantity": 2,
+      "unit": "teaspoons"
+    },
+    {
+      "name": "chocolate chips",
+      "quantity": 2,
+      "unit": "cups",
+      "notes": "semi-sweet or dark chocolate"
+    },
+    {
+      "name": "sea salt",
+      "quantity": 0.5,
+      "unit": "teaspoon",
+      "notes": "flaky, for sprinkling"
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Preheat oven to 375°F (190°C). Line baking sheets with parchment paper.",
+      "duration": "PT5M"
+    },
+    {
+      "order": 2,
+      "instruction": "In a medium bowl, whisk together flour, baking soda, and salt. Set aside.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 3,
+      "instruction": "In a large bowl, cream together butter, granulated sugar, and brown sugar until light and fluffy, about 3-4 minutes.",
+      "duration": "PT4M"
+    },
+    {
+      "order": 4,
+      "instruction": "Beat in eggs one at a time, then add vanilla extract.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 5,
+      "instruction": "Gradually mix in the flour mixture until just combined. Don't overmix.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 6,
+      "instruction": "Fold in chocolate chips until evenly distributed.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 7,
+      "instruction": "Drop rounded tablespoons of dough onto prepared baking sheets, spacing 2 inches apart.",
+      "duration": "PT3M"
+    },
+    {
+      "order": 8,
+      "instruction": "Sprinkle lightly with flaky sea salt if desired.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 9,
+      "instruction": "Bake for 9-11 minutes until edges are golden brown but centers still look slightly underbaked.",
+      "duration": "PT11M",
+      "notes": "Cookies will continue cooking on the hot pan"
+    },
+    {
+      "order": 10,
+      "instruction": "Cool on baking sheet for 5 minutes before transferring to a wire rack.",
+      "duration": "PT5M"
+    }
+  ],
+  "notes": "For chewier cookies, slightly underbake them. For crispier cookies, bake an extra 1-2 minutes. Store in an airtight container for up to 1 week.",
+  "media_urls": [
+    "https://images.unsplash.com/photo-1499636136210-6f4ee915583e",
+    "https://images.unsplash.com/photo-1558961363-fa8fdf82db35"
+  ]
+}

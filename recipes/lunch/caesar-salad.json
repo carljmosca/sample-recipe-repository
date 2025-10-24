@@ -1,0 +1,118 @@
+{
+  "name": "Classic Caesar Salad",
+  "source": "https://classicrecipes.com/caesar-salad",
+  "credit": "Chef Marcus Romano",
+  "description": "A traditional Caesar salad with crisp romaine lettuce, homemade croutons, and a creamy anchovy dressing.",
+  "keywords": ["salad", "classic", "quick", "lunch"],
+  "categories": ["lunch", "salad", "italian"],
+  "prep_time": "PT20M",
+  "cook_time": "PT10M",
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "romaine lettuce",
+      "quantity": 2,
+      "unit": "heads",
+      "notes": "washed and chopped"
+    },
+    {
+      "name": "day-old bread",
+      "quantity": 4,
+      "unit": "slices",
+      "notes": "for croutons"
+    },
+    {
+      "name": "olive oil",
+      "quantity": 4,
+      "unit": "tablespoons"
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 3,
+      "unit": "whole",
+      "notes": "minced"
+    },
+    {
+      "name": "anchovy fillets",
+      "quantity": 4,
+      "unit": "whole",
+      "notes": "or 2 tsp anchovy paste"
+    },
+    {
+      "name": "lemon juice",
+      "quantity": 2,
+      "unit": "tablespoons",
+      "notes": "freshly squeezed"
+    },
+    {
+      "name": "Dijon mustard",
+      "quantity": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "name": "Worcestershire sauce",
+      "quantity": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "name": "large egg yolk",
+      "quantity": 1,
+      "unit": "whole",
+      "notes": "room temperature"
+    },
+    {
+      "name": "Parmesan cheese",
+      "quantity": 0.75,
+      "unit": "cup",
+      "notes": "freshly grated"
+    },
+    {
+      "name": "black pepper",
+      "quantity": 0.25,
+      "unit": "teaspoon",
+      "notes": "freshly ground"
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Preheat oven to 375°F (190°C). Cut bread into cubes and toss with 2 tablespoons olive oil and half the minced garlic.",
+      "duration": "PT3M"
+    },
+    {
+      "order": 2,
+      "instruction": "Bake croutons for 8-10 minutes until golden brown and crispy. Set aside to cool.",
+      "duration": "PT10M"
+    },
+    {
+      "order": 3,
+      "instruction": "In a large salad bowl, mash anchovies and remaining garlic with the back of a fork until it forms a paste.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 4,
+      "instruction": "Whisk in lemon juice, Dijon mustard, Worcestershire sauce, and egg yolk until smooth.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 5,
+      "instruction": "Slowly drizzle in remaining olive oil while whisking to create an emulsion.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 6,
+      "instruction": "Add chopped romaine lettuce and toss to coat with dressing.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 7,
+      "instruction": "Add croutons and half the Parmesan cheese, toss gently. Top with remaining cheese and black pepper.",
+      "duration": "PT1M"
+    }
+  ],
+  "notes": "For food safety, use pasteurized eggs or omit the raw egg yolk. The salad is best served immediately after dressing.",
+  "media_urls": [
+    "https://images.unsplash.com/photo-1546793665-c74683f339c1",
+    "https://images.unsplash.com/photo-1512621776951-a57141f2eefd"
+  ]
+}

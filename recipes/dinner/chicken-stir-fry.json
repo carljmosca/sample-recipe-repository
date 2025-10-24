@@ -1,0 +1,143 @@
+{
+  "name": "Honey Garlic Chicken Stir Fry",
+  "source": "https://asianfusion.com/stir-fry",
+  "credit": "Chef Lin Wang",
+  "description": "Quick and flavorful stir fry with tender chicken, crisp vegetables, and a sweet and savory honey garlic sauce.",
+  "keywords": ["quick", "healthy", "asian", "dinner", "gluten-free", "dairy-free"],
+  "categories": ["dinner", "asian", "stir-fry"],
+  "prep_time": "PT15M",
+  "cook_time": "PT10M",
+  "servings": 4,
+  "ingredients": [
+    {
+      "name": "boneless chicken thighs",
+      "quantity": 500,
+      "unit": "grams",
+      "notes": "cut into bite-sized pieces"
+    },
+    {
+      "name": "broccoli florets",
+      "quantity": 2,
+      "unit": "cups"
+    },
+    {
+      "name": "bell pepper",
+      "quantity": 1,
+      "unit": "whole",
+      "notes": "sliced"
+    },
+    {
+      "name": "snap peas",
+      "quantity": 1,
+      "unit": "cup"
+    },
+    {
+      "name": "carrot",
+      "quantity": 1,
+      "unit": "whole",
+      "notes": "julienned"
+    },
+    {
+      "name": "garlic cloves",
+      "quantity": 4,
+      "unit": "whole",
+      "notes": "minced"
+    },
+    {
+      "name": "fresh ginger",
+      "quantity": 1,
+      "unit": "tablespoon",
+      "notes": "minced"
+    },
+    {
+      "name": "vegetable oil",
+      "quantity": 2,
+      "unit": "tablespoons"
+    },
+    {
+      "name": "soy sauce",
+      "quantity": 3,
+      "unit": "tablespoons",
+      "notes": "use tamari for gluten-free"
+    },
+    {
+      "name": "honey",
+      "quantity": 2,
+      "unit": "tablespoons"
+    },
+    {
+      "name": "rice vinegar",
+      "quantity": 1,
+      "unit": "tablespoon"
+    },
+    {
+      "name": "cornstarch",
+      "quantity": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "name": "sesame oil",
+      "quantity": 1,
+      "unit": "teaspoon"
+    },
+    {
+      "name": "green onions",
+      "quantity": 2,
+      "unit": "stalks",
+      "notes": "sliced, for garnish"
+    },
+    {
+      "name": "sesame seeds",
+      "quantity": 1,
+      "unit": "tablespoon",
+      "notes": "for garnish"
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "In a small bowl, whisk together soy sauce, honey, rice vinegar, cornstarch, and sesame oil to make the sauce.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 2,
+      "instruction": "Heat 1 tablespoon oil in a large wok or skillet over high heat.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 3,
+      "instruction": "Add chicken pieces and cook until golden brown and cooked through, about 5-6 minutes. Remove and set aside.",
+      "duration": "PT6M"
+    },
+    {
+      "order": 4,
+      "instruction": "Add remaining oil to the pan. Add garlic and ginger, stir-fry for 30 seconds until fragrant.",
+      "duration": "PT1M"
+    },
+    {
+      "order": 5,
+      "instruction": "Add broccoli, bell pepper, and carrot. Stir-fry for 2-3 minutes until vegetables are crisp-tender.",
+      "duration": "PT3M"
+    },
+    {
+      "order": 6,
+      "instruction": "Add snap peas and return chicken to the pan. Pour sauce over everything and toss to coat.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 7,
+      "instruction": "Cook for another 1-2 minutes until sauce thickens and everything is heated through.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 8,
+      "instruction": "Garnish with green onions and sesame seeds. Serve immediately over rice.",
+      "duration": "PT1M"
+    }
+  ],
+  "notes": "The key to great stir fry is high heat and quick cooking. Have all ingredients prepped before you start cooking. Serve over steamed rice or noodles.",
+  "media_urls": [
+    "https://images.unsplash.com/photo-1603133872878-684f208fb84b",
+    "https://images.unsplash.com/photo-1512058564366-18510be2db19"
+  ]
+}

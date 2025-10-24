@@ -1,0 +1,125 @@
+{
+  "name": "Classic Italian Tiramisu",
+  "source": "https://authenticitalian.com/tiramisu",
+  "credit": "Chef Giuseppe Benedetti",
+  "description": "A traditional Italian dessert with layers of coffee-soaked ladyfingers and rich mascarpone cream. No-bake and absolutely divine.",
+  "keywords": ["italian", "dessert", "coffee", "no-bake", "elegant", "vegetarian"],
+  "categories": ["dessert", "italian", "no-bake"],
+  "prep_time": "PT30M",
+  "servings": 8,
+  "ingredients": [
+    {
+      "name": "ladyfinger cookies",
+      "quantity": 24,
+      "unit": "pieces",
+      "notes": "savoiardi or similar"
+    },
+    {
+      "name": "strong espresso",
+      "quantity": 1.5,
+      "unit": "cups",
+      "notes": "cooled to room temperature"
+    },
+    {
+      "name": "coffee liqueur",
+      "quantity": 3,
+      "unit": "tablespoons",
+      "notes": "Kahlúa or Marsala wine"
+    },
+    {
+      "name": "large egg yolks",
+      "quantity": 6,
+      "unit": "whole",
+      "notes": "room temperature"
+    },
+    {
+      "name": "granulated sugar",
+      "quantity": 0.75,
+      "unit": "cup"
+    },
+    {
+      "name": "mascarpone cheese",
+      "quantity": 500,
+      "unit": "grams",
+      "notes": "room temperature"
+    },
+    {
+      "name": "heavy cream",
+      "quantity": 1.25,
+      "unit": "cups",
+      "notes": "cold"
+    },
+    {
+      "name": "unsweetened cocoa powder",
+      "quantity": 2,
+      "unit": "tablespoons",
+      "notes": "for dusting"
+    },
+    {
+      "name": "dark chocolate",
+      "quantity": 50,
+      "unit": "grams",
+      "notes": "finely grated, optional"
+    }
+  ],
+  "steps": [
+    {
+      "order": 1,
+      "instruction": "Combine cooled espresso and coffee liqueur in a shallow dish. Set aside.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 2,
+      "instruction": "In a large bowl, whisk egg yolks and sugar until thick and pale, about 5 minutes.",
+      "duration": "PT5M"
+    },
+    {
+      "order": 3,
+      "instruction": "Add mascarpone to the egg mixture and whisk until smooth and well combined.",
+      "duration": "PT3M"
+    },
+    {
+      "order": 4,
+      "instruction": "In a separate bowl, whip heavy cream to stiff peaks.",
+      "duration": "PT3M"
+    },
+    {
+      "order": 5,
+      "instruction": "Gently fold the whipped cream into the mascarpone mixture in three additions until just combined.",
+      "duration": "PT3M",
+      "notes": "Don't overmix to keep it light and airy"
+    },
+    {
+      "order": 6,
+      "instruction": "Quickly dip each ladyfinger in the coffee mixture and arrange in a single layer in a 9x13 inch dish.",
+      "duration": "PT5M",
+      "notes": "Don't oversoak or cookies will become mushy"
+    },
+    {
+      "order": 7,
+      "instruction": "Spread half of the mascarpone mixture over the ladyfingers, smoothing with a spatula.",
+      "duration": "PT2M"
+    },
+    {
+      "order": 8,
+      "instruction": "Repeat with another layer of dipped ladyfingers and remaining mascarpone mixture.",
+      "duration": "PT5M"
+    },
+    {
+      "order": 9,
+      "instruction": "Cover with plastic wrap and refrigerate for at least 4 hours or overnight.",
+      "duration": "PT4H",
+      "notes": "Overnight chilling gives the best flavor and texture"
+    },
+    {
+      "order": 10,
+      "instruction": "Before serving, dust the top with cocoa powder and grated chocolate if using.",
+      "duration": "PT2M"
+    }
+  ],
+  "notes": "For food safety, use pasteurized eggs or egg substitute. The tiramisu can be made up to 2 days ahead and actually improves with time. Keep refrigerated until serving.",
+  "media_urls": [
+    "https://images.unsplash.com/photo-1571877227200-a0d98ea607e9",
+    "https://images.unsplash.com/photo-1606313564200-e75d5e30476c"
+  ]
+}
